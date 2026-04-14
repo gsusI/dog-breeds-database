@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: Dog Breeds Database
+message: "If you use this dataset, cite the repository and the exact version you used."
+type: dataset
+authors:
+  - given-names: Jesus
+    family-names: Iniesta
+repository-code: https://github.com/gsusI/dog-breeds-database
+url: https://github.com/gsusI/dog-breeds-database
+license: CC-BY-NC-4.0
+version: "2026-04-14"
+date-released: 2026-04-14
+abstract: "A manually curated dog-breed dataset released as CSV and SQLite, with official-source provenance fields for reviewed entries."
+keywords:
+  - dogs
+  - dog breeds
+  - dataset
+  - sqlite
+  - csv
